@@ -1,0 +1,48 @@
+{
+  "mission": "cross-check",
+  "unit": "inter-958ebf3822a14f4d4d9f7fa1d70b0274761c1bc312bdf6649c210355dbd65f9b",
+  "conclusion": "arbitrage-requis",
+  "text": "Les articles L. 1221-15-1 (partie législative) et D. 1221-24-1 (décret simple) relèvent de rangs normatifs différents et ne peuvent être fusionnés. S'ils visent bien le même registre, ils divergent directement sur la nature de la pièce à y annexer, ce qui appelle un arbitrage législatif et réglementaire.\n\n1) Sur le registre visé : **oui, il s'agit bien du même registre**, à savoir le registre unique du personnel de l'entreprise (ou de l'établissement) établie en France qui accueille les salariés détachés (L. 1221-13 et L. 1221-15-1). L'employeur établi hors de France n'est pas soumis à la tenue d'un registre unique du personnel français ; l'ellipse de D. 1221-24-1 (« annexés au registre unique du personnel ») renvoie directement au registre de l'entreprise d'accueil désigné par L. 1221-15-1, en précisant les modalités d'accessibilité au CSE et aux agents de contrôle dans l'établissement ou sur le chantier.\n\n2) Sur la ou les pièces à annexer : **discordance directe entre la loi et le décret appelant arbitrage**. L'article L. 1221-15-1 (inchangé depuis le 12 juillet 2014) impose d'annexer **la déclaration** de détachement mentionnée au I de L. 1262-2-1. Or l'article D. 1221-24-1 (modifié le 30 juillet 2020, en cohérence avec R. 1263-12 et R. 1263-13 issus de la réforme SIPSI de 2019-2020) prescrit d'annexer **les accusés de réception** des déclarations de détachement mentionnées à R. 1263-3, R. 1263-4 et R. 1263-6 — alors même que R. 1263-12 n'oblige plus le maître d'ouvrage ou donneur d'ordre qu'à se faire remettre l'accusé de réception SIPSI (et non une copie intégrale de la déclaration, malgré le maintien de « copie de la déclaration » au deuxième alinéa de L. 1262-4-1). Deux lectures s'opposent donc :\n- selon la **lecture littérale et hiérarchique**, la loi (L. 1221-15-1) n'ayant pas été modifiée, un décret simple (D. 1221-24-1) ne peut lui substituer une autre pièce : l'entreprise d'accueil devrait annexer **les deux pièces** (la déclaration de L. 1221-15-1 et l'accusé de réception de D. 1221-24-1), et ne serait pas en règle en n'annexant que le seul accusé de réception SIPSI ;\n- selon la **lecture fonctionnelle** alignée sur la dématérialisation SIPSI (R. 1263-12), l'accusé de réception SIPSI tient lieu de justificatif de la déclaration et se substitue à l'annexion de la déclaration complète. Un arbitrage législatif est donc nécessaire pour aligner L. 1221-15-1 (et L. 1262-4-1) sur l'accusé de réception SIPSI de D. 1221-24-1 et R. 1263-12 — ou, à défaut, pour exiger expressément la déclaration complète dans D. 1221-24-1 — tout en précisant dans D. 1221-24-1 qu'il s'agit du registre de l'entreprise qui accueille les salariés détachés.",
+  "sources": [
+    {
+      "article_id": "LEGIARTI000029230933",
+      "analysis": "Article L. 1221-15-1 (lot-000006900838, partie législative, en vigueur le 12 juillet 2014) : dispose que « La déclaration mentionnée au I de l'article L. 1262-2-1 est annexée au registre unique du personnel de l'entreprise qui accueille les salariés détachés ». Cet article législatif n'a pas été actualisé lors de l'introduction de l'accusé de réception SIPSI par les textes réglementaires de 2019-2020 et continue d'exiger littéralement l'annexion de la déclaration elle-même."
+    },
+    {
+      "article_id": "LEGIARTI000042168257",
+      "analysis": "Article D. 1221-24-1 (lot-000035492419, partie réglementaire, décret simple, en vigueur le 30 juillet 2020) : prescrit d'annexer au registre unique du personnel « les accusés de réception des déclarations de détachement mentionnées aux articles R. 1263-3, R. 1263-4 et R. 1263-6 », rendus accessibles au CSE et aux agents de contrôle dans l'établissement ou sur chaque chantier/lieu de travail distinct. S'il vise implicitement le même registre (celui de l'entreprise d'accueil), il exige une pièce différente (l'accusé de réception SIPSI) de celle imposée par la loi L. 1221-15-1 (la déclaration)."
+    }
+  ],
+  "cases": [
+    {
+      "kind": "nominal",
+      "article_ids": [
+        "LEGIARTI000029230933",
+        "LEGIARTI000042168257"
+      ],
+      "facts": "Une entreprise française accueille des salariés détachés par un prestataire étranger (L. 1262-1, 1°). Conformément à R. 1263-12, elle s'est fait remettre avant le début du détachement l'accusé de réception de la déclaration effectuée sur le téléservice SIPSI et annexe uniquement cet accusé de réception à son registre unique du personnel, sans posséder ni annexer la déclaration de détachement elle-même. Lors d'un contrôle, l'inspection du travail vérifie le registre.",
+      "source_outcome": "Deux lectures conduisent à des issues opposées : au regard de D. 1221-24-1 (et de la vérification réputée accomplie par R. 1263-12), l'entreprise d'accueil est en règle en annexant l'accusé de réception SIPSI à son registre ; au regard de la lettre de la loi L. 1221-15-1 (norme supérieure), qui exige d'annexer « la déclaration mentionnée au I de l'article L. 1262-2-1 », l'annexion du seul accusé de réception est littéralement insuffisante.",
+      "draft_outcome": "Arbitrage requis : le législateur doit harmoniser L. 1221-15-1 avec D. 1221-24-1 (en remplaçant « La déclaration » par « L'accusé de réception de la déclaration », ou inversement en imposant les deux pièces), afin qu'une entreprise d'accueil se conformant à R. 1263-12 et D. 1221-24-1 ne reste pas exposée à une non-conformité littérale à L. 1221-15-1."
+    },
+    {
+      "kind": "limite",
+      "article_ids": [
+        "LEGIARTI000029230933",
+        "LEGIARTI000042168257"
+      ],
+      "facts": "Une entreprise française accueillant des salariés détachés sur un chantier extérieur à son établissement principal tient son registre unique du personnel au siège, et annexe à la fois la copie de la déclaration de détachement et l'accusé de réception SIPSI sur le chantier, à disposition du CSE et des agents de contrôle.",
+      "source_outcome": "En annexant les deux pièces au registre unique du personnel de l'entreprise d'accueil et en les tenant accessibles sur le chantier conformément à D. 1221-24-1, l'entreprise satisfait simultanément à la lettre de L. 1221-15-1 et à celle de D. 1221-24-1, ce qui confirme que les deux textes visent bien le même registre (celui de l'entreprise d'accueil) mais montre le surcroît d'exigence créé par leur défaut de coordination.",
+      "draft_outcome": "Arbitrage requis : bien qu'une pratique prudente cumule les deux pièces, D. 1221-24-1 devrait mentionner expressément « de l'entreprise qui accueille les salariés détachés » et le couple L. 1221-15-1 / D. 1221-24-1 doit trancher si l'accusé de réception suffit seul."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000029230933",
+        "LEGIARTI000042168257"
+      ],
+      "facts": "Un employeur établi hors de France détache temporairement des salariés en France pour son propre compte (sans client ni entreprise d'accueil établie en France, cas exclu du I de L. 1262-2-1 qui ne vise que les 1° et 2° de L. 1262-1 et L. 1262-2).",
+      "source_outcome": "En l'absence de déclaration préalable au titre du I de L. 1262-2-1 (et en l'absence d'entreprise établie en France accueillant les salariés détachés et tenant un registre unique du personnel), ni L. 1221-15-1 ni D. 1221-24-1 ne trouvent à s'appliquer.",
+      "draft_outcome": "Résultat identique dans cette exception : le registre visé par les deux articles est bien celui de l'entreprise d'accueil en France pour les détachements soumis à déclaration préalable."
+    }
+  ]
+}
