@@ -1,0 +1,55 @@
+{
+  "mission": "cross-check",
+  "unit": "inter-d44f74d1707576bbdf01b6541ecddb31962caa9aacfb8d9d8c215bae53883562",
+  "conclusion": "arbitrage-requis",
+  "text": "Les articles L. 5422-2 (partie législative), R. 5422-1 (durée minimale d'indemnisation de l'allocation d'assurance) et R. 5412-6 (mise en œuvre d'une sanction en cas d'interruption du versement pour un autre motif) relèvent de rangs normatifs et de titres distincts et ne doivent pas être fusionnés. En revanche, leur articulation laisse sans réponse explicite la règle de conversion entre « la durée restante » de la sanction et « le nombre d'allocations journalières » imputées sur le reliquat dans R. 5412-6, ce qui appelle un arbitrage réglementaire.\n\nD'une part, pour l'allocation d'assurance (ARE) prévue à L. 5422-2, l'article R. 5422-1 exprime la durée d'indemnisation en **jours calendaires** (planchers de 182 ou 152 jours calendaires) ; en cas de suppression totale d'un droit ARE dont chaque jour de reliquat correspond à une allocation journalière calendaire, la lecture par parallélisme conduit naturellement à imputer une allocation journalière par jour calendaire restant de la sanction.\n\nD'autre part, deux indéterminations concrètes résultent directement de la rédaction de R. 5412-6 (issue du décret applicable au 1er juin 2025) et font diverger le calcul du reliquat imputé :\n1° **Conversion mois / jours calendaires vs mensualisation** : les sanctions de suppression des articles R. 5412-1 à R. 5412-3 sont fixées en **mois** (un à quatre mois), tandis que R. 5412-6 prescrit d'imputer « le nombre d'allocations journalières correspondant à la durée restante » sans préciser si cette correspondance s'effectue en **jours calendaires réels** de la période restante (ex. 28 jours en février, 31 jours en juillet, par cohérence avec le décompte en jours calendaires de R. 5422-1) ou selon les règles conventionnelles de versement mensuel forfaitaire de l'allocation d'assurance (30 allocations journalières par mois civil, ou nombre d'allocations qui auraient effectivement été servies) ;\n2° **Suppression partielle (≥ 30 %)** : depuis le 1er juin 2025, le 2° de R. 5412-1 permet une sanction de **suppression partielle** (« d'au moins 30 % du montant » pour un à quatre mois). Or R. 5412-6 vise indistinctement toute « sanction portant suppression du revenu de remplacement » sans préciser si le nombre d'allocations journalières imputées sur le reliquat est proratisé au taux de suppression (ex. 30 % des jours calendaires restants) ou imputé à raison d'une allocation entière par jour calendaire restant — ce qui aggraverait indûment une suppression partielle en suppression totale du seul fait d'une interruption (reprise d'emploi, arrêt maladie). Un arbitrage réglementaire est donc requis dans R. 5412-6 pour préciser l'unité de décompte (jour calendaire réel ou base forfaitaire) et la règle de proratisation en cas de suppression partielle.",
+  "sources": [
+    {
+      "article_id": "LEGIARTI000051679610",
+      "analysis": "Article R. 5412-6 (lot-000051679594, titre Ier, chapitre II « Sanctions des demandeurs d'emploi », en vigueur le 1er juin 2025) : prévoit que lorsque le versement du revenu de remplacement (L. 5421-1) doit être interrompu pour un autre motif au cours de l'exécution d'une sanction portant suppression, la sanction est exécutée par « l'imputation du nombre d'allocations journalières correspondant à la durée restante sur le reliquat des droits de l'intéressé ». L'article n'explicite ni si la « durée restante » (d'une sanction prononcée en mois selon R. 5412-1 à R. 5412-3) est convertie en jours calendaires réels ou sur une base mensuelle forfaitaire, ni comment imputer une suppression partielle (≥ 30 %, R. 5412-1, 2°)."
+    },
+    {
+      "article_id": "LEGIARTI000053731270",
+      "analysis": "Article R. 5422-1 (lot-000051679594, titre II, chapitre II « Régime d'assurance », en vigueur le 30 mars 2026) : fixe la durée minimale d'indemnisation de l'allocation d'assurance prévue à L. 5422-2 à 182 jours calendaires (ou 152 jours calendaires par dérogation pour certains contrats courts/saisonniers modulés), diminuée le cas échéant de la durée du CSP. Il établit que la durée des droits ARE s'exprime en jours calendaires, mais ne régit pas les modalités d'imputation des sanctions de R. 5412-6."
+    },
+    {
+      "article_id": "LEGIARTI000054241899",
+      "analysis": "Article L. 5422-2 (lot-000006903815, partie législative, en vigueur le 13 juin 2026) : pose le principe de durées limitées d'allocation d'assurance tenant compte de l'âge, de l'activité antérieure, et le cas échéant de la formation ou d'une rupture conventionnelle, avec des durées planchers renvoyées à un décret en Conseil d'État (R. 5422-1)."
+    }
+  ],
+  "cases": [
+    {
+      "kind": "nominal",
+      "article_ids": [
+        "LEGIARTI000051679610",
+        "LEGIARTI000053731270",
+        "LEGIARTI000054241899"
+      ],
+      "facts": "Un demandeur d'emploi titulaire d'un droit à l'allocation d'assurance (L. 5422-2) d'une durée minimale de 182 jours calendaires (R. 5422-1) fait l'objet d'une sanction de suppression totale de deux mois (R. 5412-3) prenant effet le 1er juillet. Après exactement un mois (le 31 juillet), il reprend un emploi salarié, interrompant le versement de l'ARE pour un autre motif ; il reste le mois d'août (31 jours calendaires) de sanction à exécuter.",
+      "source_outcome": "En application de R. 5412-6, le solde de la sanction s'impute en nombre d'allocations journalières sur le reliquat de ses droits. Cependant, deux calculs divergent d'une journée selon la méthode retenue : par jour calendaire réel restant (en cohérence avec R. 5422-1), l'imputation porte sur 31 allocations journalières (août comptant 31 jours) ; sur la base conventionnelle d'un mois indemnisé forfaitairement à 30 allocations journalières, l'imputation porte sur 30 allocations journalières.",
+      "draft_outcome": "Arbitrage requis : R. 5412-6 doit préciser si « le nombre d'allocations journalières correspondant à la durée restante » se décompte au jour calendaire réel (comme R. 5422-1) ou selon la base mensuelle de paiement de l'allocation concernée."
+    },
+    {
+      "kind": "limite",
+      "article_ids": [
+        "LEGIARTI000051679610",
+        "LEGIARTI000053731270",
+        "LEGIARTI000054241899"
+      ],
+      "facts": "Un demandeur d'emploi indemnisé en ARE (L. 5422-2, durée comptée en jours calendaires selon R. 5422-1) fait l'objet, en cas de réitération d'un manquement, d'une suppression partielle de 30 % du montant de son revenu de remplacement pendant deux mois (R. 5412-1, 2°). Au bout de trente jours, le versement de son ARE est interrompu pour arrêt maladie (autre motif) alors qu'il reste un mois (30 jours calendaires) de sanction.",
+      "source_outcome": "Deux lectures conduisent à des résultats radicalement différents : une lecture littérale de R. 5412-6 imputant une allocation journalière entière par jour calendaire restant (30 allocations journalières) transformerait une sanction partielle de 30 % en perte intégrale de 100 % sur le reliquat ; une lecture proportionnelle impute 30 % de 30 jours, soit 9 allocations journalières (avec en outre la question d'arrondi lorsque le produit n'est pas entier).",
+      "draft_outcome": "Arbitrage requis : le décret doit préciser dans R. 5412-6 la règle d'imputation proportionnelle (et d'arrondi) lorsque la sanction porte suppression partielle du revenu de remplacement en application de R. 5412-1, 2°."
+    },
+    {
+      "kind": "exception",
+      "article_ids": [
+        "LEGIARTI000051679610",
+        "LEGIARTI000053731270",
+        "LEGIARTI000054241899"
+      ],
+      "facts": "Un demandeur d'emploi bénéficiaire de l'allocation d'assurance (L. 5422-2) fait l'objet d'une simple suspension temporaire de 30 % de son revenu de remplacement pendant un mois (R. 5412-1, 1°), et non d'une suppression, puis retrouve un emploi au quinzième jour.",
+      "source_outcome": "L'article R. 5412-6 ne vise expressément que les sanctions « portant suppression du revenu de remplacement » et non les simples mesures de suspension : aucune imputation définitive d'allocations journalières sur le reliquat des droits ARE de L. 5422-2 / R. 5422-1 ne peut avoir lieu.",
+      "draft_outcome": "Résultat identique dans cette exception : le mécanisme d'imputation sur le reliquat de R. 5412-6 reste cantonné aux sanctions de suppression."
+    }
+  ]
+}
